@@ -1,2 +1,1 @@
-# truco_argentino
-Juego de truco argentino
+# tp-final-laboratorio
